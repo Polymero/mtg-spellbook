@@ -1,5 +1,6 @@
 using System.Runtime.CompilerServices;
 using System.Text.Json;
+using System.IO.Compression;
 using System.Threading.Channels;
 using System.Threading.Tasks;
 using EFCore.BulkExtensions;
@@ -8,6 +9,7 @@ using Microsoft.EntityFrameworkCore;
 using Spellbox.Contexts;
 using Spellbox.Model;
 using Spellbox.Utilities;
+using System.Text;
 
 
 namespace Spellbox.Services
@@ -199,7 +201,7 @@ namespace Spellbox.Services
                 .GetProperty("data")
                 .EnumerateArray()
                 .First(x => x.GetProperty("type").GetString() == "default_cards")
-                .GetProperty("download_uri")
+                .GetProperty("jsonl_download_uri")
                 .GetString()!;
         }
 
@@ -220,17 +222,31 @@ namespace Spellbox.Services
 
             resp.EnsureSuccessStatusCode();
 
-            await using var stream = await resp.Content.ReadAsStreamAsync(ct);
-            using var jdoc = await JsonDocument.ParseAsync(stream, new JsonDocumentOptions
-            {
-                AllowTrailingCommas = true
-            }, ct);
+            await using var body = await resp.Content.ReadAsStreamAsync(ct);
 
-            foreach (var element in jdoc.RootElement.EnumerateArray())
+            await using Stream data = IsGzip(resp)
+                ? new GZipStream(body, CompressionMode.Decompress)
+                : body;
+
+            using var reader = new StreamReader(data, Encoding.UTF8);
+
+            while (await reader.ReadLineAsync(ct) is { } line)
             {
-                ct.ThrowIfCancellationRequested();
-                yield return element;
+                if (string.IsNullOrWhiteSpace(line))
+                    continue;
+
+                using var doc = JsonDocument.Parse(line);
+                yield return doc.RootElement.Clone();
             }
+        }
+
+        private static bool IsGzip(HttpResponseMessage resp)
+        {
+            var path = resp.RequestMessage?.RequestUri?.AbsolutePath ?? "";
+            var mediaType = resp.Content.Headers.ContentType?.MediaType;
+
+            return path.EndsWith(".gz", StringComparison.OrdinalIgnoreCase)
+                || mediaType is "application/gzip" or "application/x-gzip";
         }
 
 

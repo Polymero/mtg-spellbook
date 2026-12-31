@@ -393,11 +393,6 @@ C:/Users/Nika/mtg-spellbook/Spellbox/Spellbox/bin/Debug/net8.0/runtimes/win/lib/
 C:/Users/Nika/mtg-spellbook/Spellbox/Spellbox/bin/Debug/net8.0/runtimes/browser/lib/net8.0/System.Text.Encodings.Web.dll
 C:/Users/Nika/mtg-spellbook/Spellbox/Spellbox/obj/Debug/net8.0/staticwebassets.build.json
 C:/Users/Nika/mtg-spellbook/Spellbox/Spellbox/obj/Debug/net8.0/staticwebassets.development.json
-C:/Users/Nika/mtg-spellbook/Spellbox/Spellbox/obj/Debug/net8.0/staticwebassets/msbuild.Spellbox.Microsoft.AspNetCore.StaticWebAssets.props
-C:/Users/Nika/mtg-spellbook/Spellbox/Spellbox/obj/Debug/net8.0/staticwebassets/msbuild.build.Spellbox.props
-C:/Users/Nika/mtg-spellbook/Spellbox/Spellbox/obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.Spellbox.props
-C:/Users/Nika/mtg-spellbook/Spellbox/Spellbox/obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.Spellbox.props
-C:/Users/Nika/mtg-spellbook/Spellbox/Spellbox/obj/Debug/net8.0/staticwebassets.pack.json
 C:/Users/Nika/mtg-spellbook/Spellbox/Spellbox/obj/Debug/net8.0/scopedcss/Components/Layout/MainLayout.razor.rz.scp.css
 C:/Users/Nika/mtg-spellbook/Spellbox/Spellbox/obj/Debug/net8.0/scopedcss/Components/Layout/NavMenu.razor.rz.scp.css
 C:/Users/Nika/mtg-spellbook/Spellbox/Spellbox/obj/Debug/net8.0/scopedcss/bundle/Spellbox.styles.css
@@ -605,11 +600,6 @@ C:\Users\Nika\mtg-spellbook\Spellbox\Spellbox\obj\Debug\net8.0\Spellbox.MvcAppli
 C:\Users\Nika\mtg-spellbook\Spellbox\Spellbox\obj\Debug\net8.0\Spellbox.sourcelink.json
 C:\Users\Nika\mtg-spellbook\Spellbox\Spellbox\obj\Debug\net8.0\staticwebassets.build.json
 C:\Users\Nika\mtg-spellbook\Spellbox\Spellbox\obj\Debug\net8.0\staticwebassets.development.json
-C:\Users\Nika\mtg-spellbook\Spellbox\Spellbox\obj\Debug\net8.0\staticwebassets\msbuild.Spellbox.Microsoft.AspNetCore.StaticWebAssets.props
-C:\Users\Nika\mtg-spellbook\Spellbox\Spellbox\obj\Debug\net8.0\staticwebassets\msbuild.build.Spellbox.props
-C:\Users\Nika\mtg-spellbook\Spellbox\Spellbox\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.Spellbox.props
-C:\Users\Nika\mtg-spellbook\Spellbox\Spellbox\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.Spellbox.props
-C:\Users\Nika\mtg-spellbook\Spellbox\Spellbox\obj\Debug\net8.0\staticwebassets.pack.json
 C:\Users\Nika\mtg-spellbook\Spellbox\Spellbox\obj\Debug\net8.0\scopedcss\Components\Layout\CollectionBinderCard.razor.rz.scp.css
 C:\Users\Nika\mtg-spellbook\Spellbox\Spellbox\obj\Debug\net8.0\scopedcss\Components\Layout\CollectionDeckCard.razor.rz.scp.css
 C:\Users\Nika\mtg-spellbook\Spellbox\Spellbox\obj\Debug\net8.0\scopedcss\Components\Layout\MainLayout.razor.rz.scp.css
@@ -622,3 +612,11 @@ C:\Users\Nika\mtg-spellbook\Spellbox\Spellbox\obj\Debug\net8.0\refint\Spellbox.d
 C:\Users\Nika\mtg-spellbook\Spellbox\Spellbox\obj\Debug\net8.0\Spellbox.pdb
 C:\Users\Nika\mtg-spellbook\Spellbox\Spellbox\obj\Debug\net8.0\Spellbox.genruntimeconfig.cache
 C:\Users\Nika\mtg-spellbook\Spellbox\Spellbox\obj\Debug\net8.0\ref\Spellbox.dll
+C:\Users\Nika\mtg-spellbook\Spellbox\Spellbox\bin\Debug\net8.0\Spellbox.staticwebassets.endpoints.json
+C:\Users\Nika\mtg-spellbook\Spellbox\Spellbox\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\Nika\mtg-spellbook\Spellbox\Spellbox\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\Nika\mtg-spellbook\Spellbox\Spellbox\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\Nika\mtg-spellbook\Spellbox\Spellbox\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\Nika\mtg-spellbook\Spellbox\Spellbox\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\Nika\mtg-spellbook\Spellbox\Spellbox\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Nika\mtg-spellbook\Spellbox\Spellbox\obj\Debug\net8.0\swae.build.ex.cache

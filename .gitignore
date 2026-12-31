@@ -1,0 +1,14 @@
+# Dependencies & build output
+node_modules/
+__pycache__/
+dist/
+build/
+Publishes/
+
+# Secrets & local files
+.env
+*.local
+
+# OS files
+.DS_Store
+Thumbs.db

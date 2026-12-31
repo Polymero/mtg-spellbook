@@ -1,0 +1,7 @@
+C:\Users\Nika\mtg-spellbook\Publishes\261228Win\appsettings.Development.json
+C:\Users\Nika\mtg-spellbook\Publishes\261228Win\appsettings.json
+C:\Users\Nika\mtg-spellbook\Publishes\261228Win\Spellbox.pdb
+C:\Users\Nika\mtg-spellbook\Publishes\261228Win\aspnetcorev2_inprocess.dll
+C:\Users\Nika\mtg-spellbook\Publishes\261228Win\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Nika\mtg-spellbook\Publishes\261228Win\e_sqlite3.dll
+C:\Users\Nika\mtg-spellbook\Publishes\261228Win\Spellbox.exe

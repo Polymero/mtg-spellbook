@@ -1,4 +1,4 @@
-/* _content/Spellbox/Components/Layout/CollectionBinderCard.razor.rz.scp.css */
+/* /Components/Layout/CollectionBinderCard.razor.rz.scp.css */
 .collection-card[b-2x9ete8c5h] {
     min-height: 120px;
 }
@@ -18,7 +18,7 @@
     object-fit: cover;
     object-position: 50% 20%;
 }
-/* _content/Spellbox/Components/Layout/CollectionDeckCard.razor.rz.scp.css */
+/* /Components/Layout/CollectionDeckCard.razor.rz.scp.css */
 .collection-card[b-u5o2rsud4i] {
     min-height: 120px;
 }
@@ -38,7 +38,7 @@
     object-fit: cover;
     object-position: 50% 20%;
 }
-/* _content/Spellbox/Components/Layout/MainLayout.razor.rz.scp.css */
+/* /Components/Layout/MainLayout.razor.rz.scp.css */
 .page[b-u2c2xiooig] {
     position: relative;
     display: flex;
@@ -149,7 +149,7 @@ main[b-u2c2xiooig] {
         right: 0.75rem;
         top: 0.5rem;
     }
-/* _content/Spellbox/Components/Layout/NavMenu.razor.rz.scp.css */
+/* /Components/Layout/NavMenu.razor.rz.scp.css */
 .navbar-toggler[b-9gzss017zn] {
     appearance: none;
     cursor: pointer;

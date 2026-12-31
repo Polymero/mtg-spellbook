@@ -1,0 +1,5 @@
+C:\Users\Nika\mtg-spellbook\Publishes\261228Linux\appsettings.Development.json
+C:\Users\Nika\mtg-spellbook\Publishes\261228Linux\appsettings.json
+C:\Users\Nika\mtg-spellbook\Publishes\261228Linux\Spellbox.pdb
+C:\Users\Nika\mtg-spellbook\Publishes\261228Linux\libe_sqlite3.so
+C:\Users\Nika\mtg-spellbook\Publishes\261228Linux\Spellbox
